@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Timestamp",
+  "version": "1.0",
+  "description": "Automatically prepends a timestamp to every message you send on claude.ai",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["page-script.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
